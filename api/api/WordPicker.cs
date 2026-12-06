@@ -28,7 +28,8 @@ namespace api
                 case 8:
                     words = File.ReadAllLines("8letter.txt");
                     break;
-                case 9: words = File.ReadAllLines("9letter.txt");
+                case 9: 
+                    words = File.ReadAllLines("9letter.txt");
                     break;
                 case 10:
                     words = File.ReadAllLines("10letter.txt");
