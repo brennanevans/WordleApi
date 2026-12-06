@@ -1,0 +1,15 @@
+cat
+dog
+sun
+hat
+pen
+cup
+box
+map
+key
+jar
+bed
+fox
+owl
+tea
+ink

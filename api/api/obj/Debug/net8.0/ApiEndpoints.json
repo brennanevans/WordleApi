@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "api.Controllers.WordLengthController",
+    "Method": "Get",
+    "RelativePath": "wordlength",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "wordlength",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
